@@ -6,6 +6,10 @@ Makey75 V3 是一款 83 键自制机械键盘，使用 Waveshare RP2040-Tiny 作
 
 > 本项目涉及 PCB 焊接、3D 打印和键盘组装，适合具备一定动手能力的制作者。Touch ID 版本需要自行准备并移植相应部件。
 
+## 项目视频
+
+在哔哩哔哩观看 [Makey75 V3 项目介绍](https://www.bilibili.com/video/BV1ynuo6tEYG)。
+
 ## 主要特性
 
 - 83 键布局
