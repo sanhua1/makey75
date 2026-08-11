@@ -6,6 +6,14 @@ Makey75 V3 is an 83-key DIY mechanical keyboard powered by a Waveshare RP2040-Ti
 
 > This project involves PCB soldering, 3D printing, and keyboard assembly, and is intended for makers with some hands-on experience. The Touch ID version requires you to source and transplant the relevant components yourself.
 
+## Showcase
+
+![Makey75 V3 finished keyboard](assets/makey75-v3-keyboard.png)
+
+<p align="center">
+  <img src="assets/makey75-v3-demo.webp" alt="Makey75 V3 demonstration" width="420">
+</p>
+
 ## Project Video
 
 Watch the [Makey75 V3 project introduction on Bilibili](https://www.bilibili.com/video/BV1ynuo6tEYG).
