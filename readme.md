@@ -54,11 +54,9 @@ release/
 └── 物料成本.md                         # Build cost estimate
 ```
 
-The [`release.zip`](release.zip) file in the repository root is an archive of the release files. Before using it, compare its contents with the [`release`](release/) directory to make sure it includes all the files you need.
-
 ## Build Process
 
-1. A pre-exported Gerber archive is not included for the 83-key keyboard PCB. Open the [project file](release/pcb/jialichuang_eda/makey75_v3.epro2) in EasyEDA Pro, select `PCB1`, and use File → Export → PCB Fabrication File (Gerber). Use the newly exported ZIP to order the keyboard PCB. The existing [`makey75_v3.zip`](release/pcb/gerber/makey75_v3.zip) is only for the USB hub (`PCB2`); do not use it to order the keyboard PCB.
+1. A pre-exported Gerber archive is not included for the 83-key keyboard PCB. Open the [project file](release/pcb/jialichuang_eda/makey75_v3.epro2) in EasyEDA Pro, select `PCB1`, and choose Export → PCB Fabrication File (Gerber) from the top menu. Use the newly exported ZIP to order the keyboard PCB. The existing [`makey75_v3.zip`](release/pcb/gerber/makey75_v3.zip) is only for the USB hub (`PCB2`); do not use it to order the keyboard PCB.
 2. Purchase and solder the components listed in the BOMs under [`release/pcb/bom`](release/pcb/bom/).
 3. Use [`release/plate/makey_75_plate.dwg`](release/plate/makey_75_plate.dwg) to manufacture the plate. If you need plate foam, you can also send this drawing to a custom foam vendor, who can add the required stabilizer cutouts. The FR4 plate I ordered cost CNY 35 per piece, while the plate foam cost CNY 20 per piece.
 4. Select the appropriate top case from [`release/3d_print`](release/3d_print/) and print all required parts. Choose `case_top_without_touchid.stl` if you are not using Touch ID. Choose `case_top_with_touchid.stl` and print the required Touch ID parts if you are using Touch ID.
