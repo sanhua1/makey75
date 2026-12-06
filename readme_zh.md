@@ -48,7 +48,7 @@ release/
 │   └── Makey75_V3_VIA.json           # VIA 键盘定义
 ├── pcb/
 │   ├── bom/                           # 键盘 PCB 与 Hub BOM
-│   ├── gerber/makey75_v3.zip          # PCB Gerber 生产文件
+│   ├── gerber/makey75_v3.zip          # USB Hub（PCB2）Gerber
 │   └── jialichuang_eda/makey75_v3.epro2 	# 嘉立创EDA项目文件
 ├── plate/makey_75_plate.dwg           # 定位板图纸
 └── 物料成本.md                         # 复刻成本参考
@@ -58,7 +58,7 @@ release/
 
 ## 制作流程
 
-1. 使用 [`release/pcb/gerber/makey75_v3.zip`](release/pcb/gerber/makey75_v3.zip) 下单生产 PCB；需要修改设计时可使用 [`makey75_v3.epro2`](release/pcb/jialichuang_eda/makey75_v3.epro2)。
+1. 83 键键盘主板尚未提供预导出的 Gerber。请在嘉立创 EDA 专业版中打开 [项目文件](release/pcb/jialichuang_eda/makey75_v3.epro2)，选中 `PCB1`，通过「文件 → 导出 → PCB 制板文件（Gerber）」导出主板 Gerber，再用新导出的 ZIP 下单。现有的 [`makey75_v3.zip`](release/pcb/gerber/makey75_v3.zip) 仅适用于 USB Hub（`PCB2`），请勿用它下单键盘主板。
 2. 根据 [`release/pcb/bom`](release/pcb/bom/) 中的 BOM 采购并焊接元件。
 3. 使用 [`release/plate/makey_75_plate.dwg`](release/plate/makey_75_plate.dwg) 加工定位板。若需要夹心棉，也可以把该图纸发给夹心棉定制商家，他们会帮你开出卫星轴区域。我定的fr4定位板是35一张，夹心棉是20一张。
 4. 从 [`release/3d_print`](release/3d_print/) 选择对应上壳并打印全部所需结构件。不使用 Touch ID 时选择 `case_top_without_touchid.stl`；使用 Touch ID 时选择 `case_top_with_touchid.stl`，并按需要打印 Touch ID 相关结构件。
